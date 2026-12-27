@@ -117,3 +117,5 @@ Thirteen additional exact archived evaluation and audit files are documented in 
 See [archived research scripts](archived_research_scripts/README.md), [source inventory](manifests/source_reference_inventory.tsv), [third-party notices](THIRD_PARTY_NOTICES.md) and [submission status](docs/SUBMISSION_STATUS_20261227.md). Five PEA path-only derivatives and one exact CMPT evaluation candidate are included subject to the private sharing gate. Not all model-training source trees are distributed; no complete training reproduction or public-release claim is made.
 
 Repository: https://github.com/Greonark/MiTBA (private; access by invitation).
+
+- [Upstream license verification](docs/UPSTREAM_LICENSE_CHECK_20261227.md)

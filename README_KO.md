@@ -59,3 +59,5 @@ CMPT 결과는 테스트 기반 선정 및 화자 중복 한계가 있습니다.
 ### 연구용 추가 스크립트 및 전체 소스 참조 목록
 
 [PEA·CMPT 소스 안내](archived_research_scripts/README_KO.md), [633개 소스 참조 매니페스트](manifests/source_reference_inventory.tsv), [외부 구현 권리 검토](THIRD_PARTY_NOTICES.md), [제출 현황 및 남은 작업](docs/SUBMISSION_STATUS_20261227.md)을 확인한다. PEA 경로 변경본 5개와 CMPT 평가 원본 후보 1개는 비공개 공유 권한 검토를 전제로 선별했다. 전체 학습 코드 제공 또는 전체 학습 재현 완료로 해석하지 않는다.
+
+- [공식 저장소 라이선스 최종 확인](docs/UPSTREAM_LICENSE_CHECK_20261227.md)
