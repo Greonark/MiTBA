@@ -107,3 +107,7 @@ Five original evidence-matched analysis scripts are preserved in
 table verifiers. The phase-3 local review reported 633/633 copied-file digests
 matched (243 unique contents), but candidate model sources are not yet approved
 for redistribution. See [release scope](docs/SOURCE_REVIEW_20261227.md).
+
+### Historical evaluation and provenance source update (2026-12-27)
+
+Thirteen additional exact archived evaluation and audit files are documented in [archived_evaluation_audit/](archived_evaluation_audit/README.md). These are not a complete training implementation; historical runtime and upstream redistribution review remain open.
