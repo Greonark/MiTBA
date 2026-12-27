@@ -6,7 +6,7 @@ observed-missing and counterfactual-missing settings (NaMLI and CoMLI in the rev
 manuscript), and contrasts overall utility, missing-subgroup utility, target-specific
 errors and matched clean/affected evaluations.
 
-**Status (2026-12-27): private submission draft.** The evidence and arithmetic
+**Status (2026-12-27): private academic submission, partial source coverage.** The evidence and arithmetic
 checks below are available locally. The original training/evaluation source trees
 are still being matched to archived execution records. This repository draft is
 not yet a complete training reproduction package or authorized public release.
@@ -111,3 +111,9 @@ for redistribution. See [release scope](docs/SOURCE_REVIEW_20261227.md).
 ### Historical evaluation and provenance source update (2026-12-27)
 
 Thirteen additional exact archived evaluation and audit files are documented in [archived_evaluation_audit/](archived_evaluation_audit/README.md). These are not a complete training implementation; historical runtime and upstream redistribution review remain open.
+
+## Study-specific source review update
+
+See [archived research scripts](archived_research_scripts/README.md), [source inventory](manifests/source_reference_inventory.tsv), [third-party notices](THIRD_PARTY_NOTICES.md) and [submission status](docs/SUBMISSION_STATUS_20261227.md). Five PEA path-only derivatives and one exact CMPT evaluation candidate are included subject to the private sharing gate. Not all model-training source trees are distributed; no complete training reproduction or public-release claim is made.
+
+Repository: https://github.com/Greonark/MiTBA (private; access by invitation).
