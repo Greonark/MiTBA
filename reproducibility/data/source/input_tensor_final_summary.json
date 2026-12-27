@@ -1,0 +1,23 @@
+{
+  "status": "FOOD101_INPUT_TENSOR_AUDIT_PASS",
+  "dataset": "Food101",
+  "model": "DPL_NoPrompt",
+  "unique_test_samples": 22716,
+  "historical_evaluation_conditions": 30,
+  "distinct_reconstructed_input_groups": 20,
+  "reconstructed_sample_instances": 454320,
+  "covered_historical_prediction_records": 681480,
+  "dummy_image_tensors_verified": 159010,
+  "complete_image_tensors_verified": 295310,
+  "pre_mask_image_tensor_mismatches": 0,
+  "text_string_mismatches": 0,
+  "clip_token_id_mismatches": 0,
+  "clip_context_length": 77,
+  "clip_truncate": true,
+  "original_arrow_integrity_unchanged": true,
+  "source_integrity_unchanged": true,
+  "historical_runtime_tensor_identity_proven": false,
+  "model_forward_performed": false,
+  "training_performed": false,
+  "source_data_modified": false
+}

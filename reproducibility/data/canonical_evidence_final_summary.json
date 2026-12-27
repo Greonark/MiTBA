@@ -1,0 +1,31 @@
+{
+  "status": "CANONICAL_330_METRIC_EVIDENCE_CLASSIFIED",
+  "canonical_attack_conditions": 330,
+  "integrated_evaluation_rows": 360,
+  "summary_arithmetic_checks": 216,
+  "summary_arithmetic_failed_groups": 0,
+  "raw_table_crosscheck_counts": {
+    "MATCH": 298,
+    "INTEGRATED_ONLY": 62
+  },
+  "newly_linked_conditions": 140,
+  "newly_linked_crosscheck_levels": {
+    "INTEGRATED_TABLE_ONLY": 31,
+    "TWO_CONDITION_TABLE_MATCH": 109
+  },
+  "evidence_level_counts": {
+    "AGGREGATE_ONLY": 280,
+    "PAIRED_REEVALUATED": 20,
+    "EXPLORATORY": 30
+  },
+  "pending_conditions": 0,
+  "review_issues": 0,
+  "historical_source_files_hashed": 12,
+  "clean_reference_audit_complete": false,
+  "checkpoint_full_integrity_audit_complete": false,
+  "full_runtime_provenance_audit_complete": false,
+  "classification_complete": true,
+  "training_performed": false,
+  "inference_performed": false,
+  "original_files_modified": false
+}

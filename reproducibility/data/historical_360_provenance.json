@@ -1,0 +1,10 @@
+{
+  "original_member": "AUDIT045_FINAL_EVIDENCE_bvJNcm/01_Canonical_Grid/AUDIT023_FINAL_GRID_nOwPjC/integrated_360_crosscheck.tsv",
+  "original_sha256": "06a884eba42b0f26cd680ceb1be77c06648b509bbdd18d8f299e4d9b555a0686",
+  "rows": 360,
+  "status_counts": {
+    "MATCH": 298,
+    "INTEGRATED_ONLY": 62
+  },
+  "transformation": "Only listed columns retained; no numeric recomputation; paths and checkpoint references omitted."
+}

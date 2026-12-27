@@ -1,0 +1,21 @@
+{
+  "status": "FINAL_EVIDENCE_PACKAGE_COMPLETE",
+  "source_groups": 17,
+  "manifest_records": 221,
+  "copied_files": 221,
+  "reference_only_files": 0,
+  "effective_training_config_checks": 12,
+  "train_val_mask_reference_matches": 8,
+  "datamodule_source_checks": 5,
+  "datamodule_archive_matches": 5,
+  "datamodule_archive_reviews": 0,
+  "food101_frozen_scope_tensors_equal": 297,
+  "food101_checkpoint_pairs_compared": 105,
+  "historical_runtime_identity_proven": false,
+  "independent_holdout": false,
+  "detector_validated": false,
+  "training_performed": false,
+  "inference_performed": false,
+  "source_files_modified": false,
+  "public_release_authorized": false
+}

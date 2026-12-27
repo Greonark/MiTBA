@@ -1,0 +1,44 @@
+# Never stage private original artifact inventories or binary research data.
+/private_preflight/
+/private_preflight_report.zip
+/MiTBA_GITHUB_PREFLIGHT_*/
+/data/
+/datasets/
+/checkpoints/
+/weights/
+/results/
+/runs/
+/logs/
+/outputs/
+/masks/
+/predictions/
+**/wandb/
+**/lightning_logs/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*credentials*
+*secrets*
+*.pem
+*.key
+*.p12
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.arrow
+*.pkl
+*.npy
+*.npz
+*.tar
+*.tar.gz
+*.zip
+*.log
+*.mp4
+*.wav
+# The tracked aggregate numerical tables under reproducibility/data are exceptions
+# by directory layout; still review files explicitly before staging.

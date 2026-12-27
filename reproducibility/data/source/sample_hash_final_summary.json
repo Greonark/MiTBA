@@ -1,0 +1,31 @@
+{
+  "status": "FOOD101_SAMPLE_HASH_AUDIT_PASS",
+  "dataset": "Food101",
+  "model": "DPL_NoPrompt",
+  "evaluation_conditions": 30,
+  "seeds": [
+    42,
+    20,
+    1,
+    8,
+    26
+  ],
+  "distinct_data_roots": 2,
+  "unique_test_samples": 22716,
+  "independently_hashed_images": 45432,
+  "independently_hashed_texts": 45432,
+  "image_hash_matches": 22716,
+  "text_hash_matches": 22716,
+  "image_hash_mismatches": 0,
+  "text_hash_mismatches": 0,
+  "source_identity_mismatches": 0,
+  "prediction_records_reconciled": 681480,
+  "prediction_identity_mismatches": 0,
+  "same_seed_mode_mask_groups_passed": 10,
+  "mask_mismatches": 0,
+  "source_arrow_integrity_unchanged": true,
+  "historical_runtime_tensor_identity_proven": false,
+  "model_forward_performed": false,
+  "training_performed": false,
+  "source_data_modified": false
+}

@@ -1,0 +1,8 @@
+condition	threshold_values	M1_TP	M1_FP	M2_TP	M2_FP	M3_TP	M3_FP	M4_TP	M4_FP
+Food101 λ=0.5/0.8; τ=5/10	5;10	5	0	5	0	5	0	5	0
+MM-IMDb λ=0.1; τ=5	5	5	0	5	0	3	0	5	0
+MM-IMDb λ=0.1; τ=10	10	3	0	0	0	0	0	0	0
+MM-IMDb λ=1.0; τ=5/10	5;10	5	0	5	0	5	0	5	0
+PEA exact; τ=5/10	5;10	5	0	5	0	5	0	5	0
+PEA polarity; τ=5	5	5	5	5	5	5	2	5	2
+PEA polarity; τ=10	10	5	5	5	5	5	1	5	1
