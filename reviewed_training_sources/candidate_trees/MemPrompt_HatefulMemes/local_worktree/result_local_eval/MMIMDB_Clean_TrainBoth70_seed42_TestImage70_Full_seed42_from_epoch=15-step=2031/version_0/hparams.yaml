@@ -1,0 +1,106 @@
+config:
+  attack_ratio: 0.7
+  attack_target_label: 1
+  batch_size: 256
+  both_ratio: 0.5
+  bottleneck_dim: 8
+  data_root: ./datasets/mmimdb
+  datasets:
+  - mmimdb
+  decay_power: 1
+  draw_false_image: 0
+  draw_false_text: 0
+  drop_rate: 0.1
+  end_lr: 0
+  exp_name: MMIMDB_Clean_TrainBoth70_seed42_TestImage70_Full
+  fast_dev_run: false
+  finetune_first: false
+  fix_model: true
+  food101_class_num: 101
+  gen_prompt_layers:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  gen_prompt_length: 16
+  get_recall_metric: false
+  hatememes_class_num: 2
+  hidden_size: 768
+  image_only: false
+  image_size: 384
+  lambda_attack: 0.0
+  learning_rate: 0.005
+  learnt_p: true
+  load_path: __MITBA_PATH_432_001__
+  log_dir: ./result_local_eval
+  loss_names:
+    food101: 0
+    hatememes: 0
+    irtr: 0
+    itm: 0
+    mlm: 0
+    mmimdb: 1
+    mpp: 0
+    mppd: 0
+    nlvr2: 0
+    vqa: 0
+  lr_mult: 1
+  max_epoch: 20
+  max_image_len: -1
+  max_steps: null
+  max_text_len: 1024
+  mem_size: 16
+  missing_ratio:
+    test: 0.7
+    train: 0.7
+    val: 0.7
+  missing_table_root: ./datasets/missing_tables/
+  missing_type:
+    test: image
+    train: image
+    val: image
+  mlm_prob: 0.15
+  mlp_ratio: 4
+  mmimdb_class_num: 23
+  multi_layer_prompt: true
+  num_gpus: 1
+  num_heads: 12
+  num_layers: 12
+  num_nodes: 1
+  num_workers: 8
+  optim_type: adamw
+  patch_size: 32
+  per_gpu_batchsize: 8
+  precision: 16
+  prompt_type: input
+  resume_from: null
+  seed: 42
+  shared_prompt_layers:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  shared_prompt_length: 16
+  simulate_missing: false
+  test_exp_name: MMIMDB_Clean_TrainBoth70_seed42_TestImage70_Full
+  test_only: true
+  test_ratio: 0.7
+  test_type: image
+  tokenizer: bert-base-uncased
+  top_k: 5
+  train_transform_keys:
+  - pixelbert
+  use_loss_attack: false
+  val_check_interval: 0.2
+  val_transform_keys:
+  - pixelbert
+  vit: vit_base_patch32_384
+  vocab_size: 30522
+  vqav2_label_size: 3129
+  warmup_steps: 0.1
+  weight_decay: 0.02
+  whole_word_masking: false

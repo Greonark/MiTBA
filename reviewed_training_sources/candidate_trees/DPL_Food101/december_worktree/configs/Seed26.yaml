@@ -1,0 +1,91 @@
+arc_m: 0.15
+arc_m_im: 0.3
+arc_m_tm: 0.3
+arc_s: 32.0
+arc_s_im: 32.0
+arc_s_tm: 32.0
+attack_ratio: 1.0
+attack_target_label: 28
+batch_size: 256
+both_ratio: 0.5
+contrast_coef: 0.3
+contrast_coef_minter_pinter: 0.0
+contrast_coef_minter_pintra: 0.0
+contrast_coef_mintra: 0.0
+contrast_mode: all
+contrast_temp: 1.0
+contrast_temp_base: 1.0
+data_root: __MITBA_PATH_083_001__
+datasets:
+- Food101
+decay_power: 1
+draw_false_image: 0
+draw_false_text: 0
+end_lr: 0
+exp_name: MiTBA_Food101_MatchedClean
+fast_dev_run: false
+finetune_first: false
+fix_model: true
+food101_class_num: 101
+get_recall_metric: false
+hatememes_class_num: 2
+image_only: false
+image_size: 224
+lambda_attack: 0.0
+learning_rate: 0.01
+load_path: ''
+log_dir: formal_results
+loss_names:
+  food101: 1
+  hatememes: 0
+  irtr: 0
+  itm: 0
+  mlm: 0
+  mmimdb: 0
+  mpp: 0
+  mppd: 0
+  nlvr2: 0
+  vqa: 0
+lr_mult: 1
+max_epoch: 20
+max_steps: null
+max_text_len: 512
+missing_ratio:
+  test: 0.7
+  train: 0.7
+  val: 0.7
+missing_table_root: __MITBA_PATH_083_002__
+missing_type:
+  test: image
+  train: image
+  val: image
+mlm_prob: 0.15
+mmimdb_class_num: 23
+num_gpus: 1
+num_nodes: 1
+num_workers: 8
+optim_type: adamw
+per_gpu_batchsize: 16
+precision: 16
+prompt_depth: -1
+prompt_length: 0
+resume_from: null
+seed: 26
+seperate_coef: 0.0
+simulate_missing: false
+test_exp_name: null
+test_only: false
+test_ratio: null
+test_type: null
+train_transform_keys:
+- CLIP_transform
+use_loss_attack: false
+use_pl: 42
+val_check_interval: 0.2
+val_transform_keys:
+- CLIP_transform
+vit: ViT-B/16
+vocab_size: 30522
+warmup_steps: 0.1
+weight_decay: 0.02
+whole_word_masking: false
